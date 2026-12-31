@@ -13,6 +13,9 @@ I'm a data analyst who turns raw data into actionable insights. I specialise in 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 **What I do**
@@ -20,17 +23,19 @@ I'm a data analyst who turns raw data into actionable insights. I specialise in 
 - 📊 Exploratory Data Analysis (EDA)
 - 🗄️ SQL Analysis & Querying
 - 👥 Customer Segmentation (RFM)
-- 📈 Interactive Dashboards
+- 🤖 Machine Learning (Churn Prediction)
+- 📈 Interactive Dashboards (Streamlit · Power BI · Tableau)
 
 ---
 
 ## 📂 Portfolio Projects
 
-### 1. 🛒 E-commerce Customer Segmentation
-> Cleaned 776,000+ transactions from the Online Retail II dataset. Built RFM segmentation to classify customers into 9 behaviour-based groups.
+### 1. 🛒 E-commerce Customer Segmentation & Churn Prediction
+> Cleaned 776,000+ transactions from the Online Retail II dataset. Built RFM segmentation to classify customers into 9 behaviour-based groups. Trained a Random Forest model (ROC-AUC 0.997) to predict churn risk. Built interactive dashboards in Streamlit and Tableau.
 
-- **Skills:** Python · Pandas · RFM Analysis · PostgreSQL · SQL · Streamlit · Plotly
+- **Skills:** Python · Pandas · RFM Analysis · PostgreSQL · SQL · scikit-learn · Streamlit · Tableau · Plotly
 - **🔗 Live App:** https://ecommerce-analysis-zrxa3n6u32vzsrzikcfsot.streamlit.app/
+- **📊 Tableau Dashboard:** https://public.tableau.com/app/profile/syed.irfan.haider.jaffer/viz/E-commerce_sales_dashboard/Dashboard1
 - **📂 GitHub:** https://github.com/IrfanHaider/ecommerce-analysis
 
 ---
@@ -65,5 +70,4 @@ I'm a data analyst who turns raw data into actionable insights. I specialise in 
 
 ---
 
-*Currently building: Machine Learning models for customer churn prediction* 🚀
-
+*Open to data analyst roles — check out my projects above!* 🚀
