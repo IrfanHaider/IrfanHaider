@@ -50,10 +50,11 @@ I'm a data analyst who turns raw data into actionable insights. I specialise in 
 ---
 
 ### 3. 👥 HR Employee Attrition Analysis
-> Analysed IBM HR dataset to identify key drivers of employee attrition. Explored impact of salary, overtime, job satisfaction, age, and tenure on employee turnover.
+> Analysed IBM HR dataset to identify key drivers of employee attrition. Explored impact of salary, overtime, job satisfaction, age, and tenure on employee turnover. Built interactive dashboards in both Streamlit and Tableau.
 
-- **Skills:** Python · Pandas · EDA · Data Visualisation · Streamlit · Plotly
+- **Skills:** Python · Pandas · EDA · Data Visualisation · Streamlit · Tableau · Plotly
 - **🔗 Live App:** https://hr-analytics-bcbrlyk3cbvvjfddq7fxvq.streamlit.app/
+- **📊 Tableau Dashboard:** https://public.tableau.com/app/profile/syed.irfan.haider.jaffer/viz/HR_Attrition_Dashboard_17987139146170/HREmployeeAttritionDashboard
 - **📂 GitHub:** https://github.com/IrfanHaider/hr-analytics
 
 ---
