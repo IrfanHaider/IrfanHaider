@@ -17,6 +17,7 @@ I'm a data analyst who turns raw data into actionable insights. I specialise in 
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-009688?style=flat&logo=fastapi&logoColor=white)
 
 **What I do**
 - 🧹 Data Cleaning & Wrangling
@@ -49,7 +50,16 @@ I'm a data analyst who turns raw data into actionable insights. I specialise in 
 
 ---
 
-### 3. 👥 HR Employee Attrition Analysis
+### 3. 🌍 Multi-Source Retail & Economic Analysis
+> Combined 3 independent data sources: Kaggle Superstore retail data (9,977 rows), World Bank GDP growth API and US Unemployment Rate API. Identified that Central Furniture is loss-making (-1.78% margin) due to 30% average discounting. Built an interactive Streamlit dashboard with economic trend charts alongside retail performance analysis.
+
+- **Skills:** Python · Pandas · REST APIs · World Bank API · Streamlit · Plotly · Multi-source data integration
+- **🔗 Live App:** https://superstoreproject-qrskaejrbjcfkr6l5fxl8b.streamlit.app/
+- **📂 GitHub:** https://github.com/IrfanHaider/superstore_project
+
+---
+
+### 4. 👥 HR Employee Attrition Analysis
 > Analysed IBM HR dataset to identify key drivers of employee attrition. Explored impact of salary, overtime, job satisfaction, age, and tenure on employee turnover. Built interactive dashboards in both Streamlit and Tableau.
 
 - **Skills:** Python · Pandas · EDA · Data Visualisation · Streamlit · Tableau · Plotly
